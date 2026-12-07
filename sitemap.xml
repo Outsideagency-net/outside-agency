@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://outsideagency.net/blog.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -139,6 +139,12 @@
   <url>
     <loc>https://outsideagency.net/blog/website-leads-without-more-ad-spend.html</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://outsideagency.net/blog/ai-receptionist-for-small-business.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

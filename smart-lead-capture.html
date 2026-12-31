@@ -16,17 +16,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:description" content="Smart Lead Capture turns more of your website visitors into leads. Included with every Outside Agency service.">
   <meta property="og:url" content="https://outsideagency.net/smart-lead-capture.html">
   <meta property="og:image" content="https://outsideagency.net/share.png">
-  <meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css?v=20261231"></head>
+  <meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css?v=20261231b"></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GNFLQCX"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -46,10 +47,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -66,51 +69,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="blog.html">Blog</a>
   <a href="smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="schedule.html" class="btn">Schedule a call</a>
+    <a href="contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
-<!-- oa:nav:end --><div id="popup-placeholder"></div>
-<section class="page-hero"><div class="container"><div class="page-hero-content">
-<h1>A second chance with people who are about to leave</h1>
-<p>Smart Lead Capture gives visitors an easy way to reach you before they go. You already paid for the traffic, so it's worth asking.</p>
-<div class="page-hero-ctas"><a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a><a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a></div>
-</div></div></section>
-<nav class="problems" aria-label="What seems to be the problem?"><ul>
-  <li><a href="services/paid-search-management.html"><b>Ads</b><span>My ads cost too much</span></a></li>
-  <li aria-current=true><a href="smart-lead-capture.html"><b>Website</b><span>People visit, nobody calls</span></a></li>
-  <li><a href="services/ai-receptionist.html"><b>Phone</b><span>We miss calls</span></a></li>
-  <li><a href="schedule.html"><b>Not sure</b><span>It's just slow</span></a></li>
-</ul></nav>
-<section class="working"><h2>How it works</h2><div>
-<p>It watches for a sign that someone is losing interest, such as time on the page, how far they've scrolled, or a cursor heading for the exit. Then it shows a short offer with a short form.</p>
-<p>If they close it, it can ask again later. The timing and the offer are set for your site. Once they send their details, it stops.</p>
-<p>The lead can go into your CRM or a spreadsheet, so someone can call back quickly.</p>
-</div></section>
-<section class="working"><h2>Two ways to get it</h2><div>
-<p>It comes with every service we manage. It's running on this site too, so you'll probably see it.</p>
-<p>If you already have an agency or run your own ads, we can add it to your website on its own.</p>
-</div></section>
-<section class="next-stop"><div class="container"><div><h2>Getting calls but missing some?</h2><p>Then look at the phone next.</p></div><a href="services/ai-receptionist.html" class="btn btn-lg">See the AI receptionist</a></div></section>
-<section class="cta-block"><div class="container">
-  <h2>Want it on your site?</h2>
-  <p>Send us your website and we'll show you where an offer would fit.</p>
-  <div class="cta-buttons"><a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a><a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a></div>
-</div></section>
+<!-- oa:nav:end -->
+<div id="popup-placeholder"></div>
+<main id="main" tabindex="-1">
+<section class="page-hero"><div class="container"><h1>Reach visitors before they leave</h1><p>Smart Lead Capture gives people a simple way to get in touch before they go. You already paid for the visit, so it's worth asking.</p><div class="cta-buttons"><a href="schedule.html" class="btn">Schedule a call</a><a href="contact.html" class="btn btn-line">Request a callback</a></div></div></section>
+<nav class="where" aria-label="Services by problem"><div class="container"><ul><li><a href="services/paid-search-management.html"><b>Ads</b> Ads cost too much</a></li><li><a href="smart-lead-capture.html" class=on><b>Website</b> Visitors don't call</a></li><li><a href="services/ai-receptionist.html"><b>Phone</b> Calls get missed</a></li></ul></div></nav>
 
+<section class="pad"><div class="container"><div class="head"><h2>How it works</h2></div><ol class="steps">
+<li><h3>It waits</h3><p>It watches for a sign that someone is losing interest, such as time on the page or a cursor heading for the exit.</p></li>
+<li><h3>It asks</h3><p>A short offer and a short form. The wording and the timing are set for your site.</p></li>
+<li><h3>It stops</h3><p>Someone who closes it may see it again later. Someone who fills it in won't.</p></li>
+<li><h3>You call back</h3><p>The lead can go into your CRM or a spreadsheet, so your team can follow up quickly.</p></li></ol></div></section>
+<section class="pad tint"><div class="container split"><h2>Two ways to get it</h2><div class="prose">
+<p><strong>With our services.</strong> It comes with every service we manage. It's on this site too, so you'll probably see it.</p>
+<p><strong>On its own.</strong> If you already have an agency or run your own ads, we can add it to your website.</p></div></div></section>
+<section class="next-stop"><div class="container"><div><h2>Getting calls but missing some?</h2><p>Then look at the phone next.</p></div><a href="services/ai-receptionist.html" class="btn btn-white">See the AI receptionist</a></div></section>
+<section class="cta-block"><div class="container">
+  <div><h2>Want it on your site?</h2><p>Send us your website and we'll show you where it would fit.</p></div>
+  <div class="cta-side"><a href="tel:+19296849710" class="cta-tel"><span class="sr">Call </span>929 684 9710</a>
+  <div class="cta-buttons"><a href="schedule.html" class="btn">Schedule a call</a><a href="contact.html" class="btn btn-line">Request a callback</a></div></div>
+</div></section>
+</main>
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="index.html" class="nav-logo">
+          <img src="logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="services/paid-search-management.html">Paid Search</a>
         <a href="services/social-media-marketing.html">Social Media Marketing</a>
         <a href="services/creative-design-agency.html">Creative Design</a>
@@ -122,20 +118,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
         <a href="schedule.html">Schedule a call</a>
+        <a href="privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -147,5 +144,5 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="components.js?v=20261231"></script><script src="main.js?v=20261231"></script>
+<script src="components.js?v=20261231b"></script><script src="main.js?v=20261231b"></script>
 </body></html>

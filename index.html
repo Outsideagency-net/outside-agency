@@ -55,7 +55,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   ]
 }
 </script>
-  <link rel="stylesheet" href="style.css?v=20261231">
+  <link rel="stylesheet" href="style.css?v=20261231b">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -64,10 +64,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -87,10 +88,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -107,77 +110,124 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="blog.html">Blog</a>
   <a href="smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="schedule.html" class="btn">Schedule a call</a>
+    <a href="contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
 <!-- oa:nav:end -->
 <div id="popup-placeholder"></div>
-<main>
-<section class="ask">
-  <h1>What seems to be the problem?</h1>
-  <div class="answers">
-    <details name="problem"><summary><span>My ads cost too much</span><em>Google Ads</em></summary>
-      <div class="reply"><p>You may be paying for clicks from job seekers and people who want to do it themselves. We block those searches and put the budget behind people ready to hire.</p><a href="services/paid-search-management.html" class="btn">Fix my ads</a></div></details>
-    <details name="problem"><summary><span>People visit, nobody calls</span><em>Your website</em></summary>
-      <div class="reply"><p>Buying more traffic won't fix that. Smart Lead Capture gives visitors an easy way to reach you before they leave, and stops asking once they do.</p><a href="smart-lead-capture.html" class="btn">Fix my website</a></div></details>
-    <details name="problem" open><summary><span>We miss calls</span><em>Your phone</em></summary>
-      <div class="reply"><p>Then more ads won't help yet. Our AI receptionist picks up when you can't, books the visit and sends urgent calls to your team.</p><a href="services/ai-receptionist.html" class="btn">Fix missed calls</a></div></details>
-    <details name="problem"><summary><span>Not sure, it's just slow</span><em>Free audit</em></summary>
-      <div class="reply"><p>That's what the audit is for. In 30 minutes we'll look at your ads, your website and how calls get answered, and tell you where we'd start.</p><a href="schedule.html" class="btn">Book a free audit</a></div></details>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="container"><h1>Your phone should ring</h1></div>
+  <div class="livery"><div class="container">
+    <div><p>We run Google Ads, help your website keep its visitors, and answer the calls you can't get to.</p>
+    <p class="for">For home service companies, local businesses and eCommerce brands.</p>
+    <a href="schedule.html" class="btn btn-bronze">Schedule a call</a></div>
+    <a href="tel:+19296849710" class="hero-tel"><span class="sr">Call </span>929 684 9710</a>
+  </div></div>
+</section>
+
+<section class="pad"><div class="container">
+  <div class="head"><h2>Why isn't it ringing?</h2><p>Pick the one that sounds most like you.</p></div>
+  <div class="finder">
+    <div role="tablist" aria-label="Why isn't your phone ringing?" aria-orientation="vertical">
+      <button type="button" role="tab" id="t0" aria-controls="p0" aria-selected="true">Calls get missed</button>
+      <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex=-1>Ads cost too much</button>
+      <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex=-1>Visitors don't call</button>
+      <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex=-1>I'm not sure</button>
+    </div>
+    <div role="tabpanel" id="p0" aria-labelledby="t0" tabindex="0">
+      <h3>Someone needs to pick up</h3>
+      <p>More ads won't help if nobody answers. Our AI receptionist picks up when you can't, books the visit and sends urgent calls to your team.</p>
+      <p class="lead-in">What we'd check first:</p>
+      <ul><li>Who answers at 7 at night?</li><li>What happens to a call you miss while you're on a job?</li><li>Do you know which ad made the phone ring?</li></ul>
+      <a href="services/ai-receptionist.html" class="btn">See the AI receptionist</a>
+    </div>
+    <div role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
+      <h3>You may be paying for the wrong clicks</h3>
+      <p>Job seekers and do-it-yourselfers click on ads too. We block those searches and put the budget behind people ready to hire.</p>
+      <p class="lead-in">What we'd check first:</p>
+      <ul><li>Which searches are you paying for?</li><li>Does each service you sell have its own ad?</li><li>Are the ads running where you don't work?</li></ul>
+      <a href="services/paid-search-management.html" class="btn">See paid search</a>
+    </div>
+    <div role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0">
+      <h3>Make it easy to reach you</h3>
+      <p>Buying more traffic won't fix a site people leave. Smart Lead Capture gives visitors a simple way to get in touch before they go.</p>
+      <p class="lead-in">What we'd check first:</p>
+      <ul><li>Can someone on a phone find your number without scrolling?</li><li>Does the page match the ad they clicked?</li><li>What happens when they're about to leave?</li></ul>
+      <a href="smart-lead-capture.html" class="btn">See Smart Lead Capture</a>
+    </div>
+    <div role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0">
+      <h3>That's what the audit is for</h3>
+      <p>It's a free 30-minute call. We look at your ads, your website and how your calls get answered, then tell you where we'd start.</p>
+      <p class="lead-in">What we'd check first:</p>
+      <ul><li>Where do your leads come from now?</li><li>How many of them do you reach?</li><li>Which jobs do you want more of?</li></ul>
+      <a href="schedule.html" class="btn">Book a free audit</a>
+    </div>
   </div>
-  <p class="who">Outside Agency runs marketing for home service companies, local businesses and eCommerce brands.</p>
-</section>
+</div></section>
 
-<section class="checks">
-  <h2>What we'd check first</h2>
-  <div class="check"><h3>Your ads</h3><ul>
-    <li>Which searches are you actually paying for?</li>
-    <li>Does each service you sell have its own ad?</li>
-    <li>Are the ads running where you don't work?</li></ul></div>
-  <div class="check"><h3>Your website</h3><ul>
-    <li>Can someone on a phone find your number without scrolling?</li>
-    <li>Does the page match the ad they just clicked?</li>
-    <li>What happens when they're about to leave?</li></ul></div>
-  <div class="check"><h3>Your phone</h3><ul>
-    <li>Who answers at 7 at night?</li>
-    <li>What happens to a call you miss while you're on a job?</li>
-    <li>Do you know which ad made the phone ring?</li></ul></div>
-</section>
+<section class="pad tint"><div class="container">
+  <div class="head"><h2>What we do</h2><p>You probably don't need all of it. We'll tell you which parts you do.</p></div>
+  <ul class="service-grid">
+    <li><a href="services/paid-search-management.html"><h3>Paid search</h3><p>Google Ads and Local Services Ads for people who are ready to hire.</p></a></li>
+    <li><a href="smart-lead-capture.html"><h3>Smart Lead Capture</h3><p>A simple way for visitors to reach you before they leave.</p></a></li>
+    <li><a href="services/ai-receptionist.html"><h3>AI receptionist</h3><p>Answers calls, books appointments and sends urgent calls to your team.</p></a></li>
+    <li><a href="services/social-media-marketing.html"><h3>Social media</h3><p>Facebook, Instagram and TikTok ads built for leads and sales.</p></a></li>
+    <li><a href="services/connected-tv-advertising.html"><h3>Connected TV</h3><p>TV ads shown to streaming households in your service area.</p></a></li>
+    <li><a href="services/programmatic-advertising.html"><h3>Programmatic ads</h3><p>Display, video and audio ads aimed by location and interest.</p></a></li>
+    <li><a href="services/digital-out-of-home-advertising.html"><h3>Digital billboards</h3><p>Your ads on digital billboards, transit screens and venue displays.</p></a></li>
+    <li><a href="services/creative-design-agency.html"><h3>Creative design</h3><p>Ads and landing pages made for the place they run.</p></a></li>
+    <li><a href="services/content-creation-services.html"><h3>Content</h3><p>Pages, posts and emails about what your customers search for.</p></a></li>
+  </ul>
+</div></section>
 
-<section class="also">
-  <p>We also do <a href="services/social-media-marketing.html">social media</a>, <a href="services/connected-tv-advertising.html">connected TV</a>, <a href="services/programmatic-advertising.html">programmatic ads</a>, <a href="services/digital-out-of-home-advertising.html">digital billboards</a>, <a href="services/creative-design-agency.html">creative design</a> and <a href="services/content-creation-services.html">content</a>.</p>
-</section>
+<section class="pad"><div class="container">
+  <div class="head"><h2>How it works</h2></div>
+  <ol class="steps">
+    <li><h3>Audit</h3><p>We look at your ads, your website and how your calls get answered. It's free.</p></li>
+    <li><h3>Plan</h3><p>You get a plan and a price. Both depend on your market and what you want to fix.</p></li>
+    <li><h3>Launch</h3><p>We build it, test it and turn it on.</p></li>
+    <li><h3>Improve</h3><p>We make changes every week and send a report every month, in plain English.</p></li>
+  </ol>
+</div></section>
 
-<section class="working">
-  <h2>Working with us</h2>
-  <div>
-    <p>We start with a free audit. You get a plan and a price, and the price depends on your market and what you want to fix.</p>
-    <p>If you go ahead, we make changes every week and send a report every month, written in plain English. You see everything we see, including what didn't work.</p>
-    <p>Contract terms depend on the client, and we agree on them with you before any work starts. If we can't help, we'll say so on the first call.</p>
+<section class="band"><div class="container">
+  <h2>Built for the businesses big agencies ignore</h2>
+  <div><p>We mostly work with home service contractors and local businesses, plus eCommerce brands. We plan around your busy season, your service area and the jobs you want more of.</p>
+  <p>If we can't help, we'll say so on the first call.</p>
+  <a href="about.html" class="btn btn-white">About us</a></div>
+</div></section>
+
+<section class="pad"><div class="container split">
+  <h2>Common questions</h2>
+  <div class="faq-list">
+    <details><summary>How much does it cost?</summary><p>It depends on your market and what you want to fix, so we give you a price after the audit. The audit is free.</p></details>
+    <details><summary>Do I have to sign a contract?</summary><p>Terms depend on the client. We agree on them with you before any work starts.</p></details>
+    <details><summary>How soon will I see results?</summary><p>Ads start producing data soon after launch. How long it takes to get steady leads depends on your market, your budget and how many people are searching.</p></details>
+    <details><summary>I already run ads. Can you take over?</summary><p>Yes. We look at the account first and show you what we find before you decide anything.</p></details>
+    <details><summary>Will callers know they're talking to an AI?</summary><p>We recommend telling them, and we can set the greeting to say so. Urgent calls can go straight to a person on your team.</p></details>
   </div>
-</section>
-
-<section class="ring">
-  <h2>Tell us what's going on.</h2>
-  <a href="tel:+19296849710" class="bignum">(929) 684-9710</a>
-  <p>Or <a href="schedule.html">pick a time for a 30-minute call</a>, or <a href="contact.html">ask us to call you</a>.</p>
-</section>
+</div></section>
+<section class="cta-block"><div class="container">
+  <div><h2>Let's get it ringing</h2><p>Call us, pick a time, or ask us to call you.</p></div>
+  <div class="cta-side"><a href="tel:+19296849710" class="cta-tel"><span class="sr">Call </span>929 684 9710</a>
+  <div class="cta-buttons"><a href="schedule.html" class="btn">Schedule a call</a><a href="contact.html" class="btn btn-line">Request a callback</a></div></div>
+</div></section>
 </main>
-
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="index.html" class="nav-logo">
+          <img src="logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="services/paid-search-management.html">Paid Search</a>
         <a href="services/social-media-marketing.html">Social Media Marketing</a>
         <a href="services/creative-design-agency.html">Creative Design</a>
@@ -189,20 +239,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
         <a href="schedule.html">Schedule a call</a>
+        <a href="privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -214,7 +265,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="components.js?v=20261231"></script>
-<script src="main.js?v=20261231"></script>
+<script src="components.js?v=20261231b"></script>
+<script src="main.js?v=20261231b"></script>
 </body>
 </html>

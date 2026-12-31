@@ -120,20 +120,40 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (converted) return; // Don't run any popup logic if converted recently
 
+    const card = overlay.querySelector('.popup-card');
+    let returnFocus = null;
+    const typing = () => /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '');
+
     const showPopup = () => {
       if (converted) return;
+      // Never interrupt someone who is filling in a form: try again shortly
+      if (typing()) { reEngageTimer = setTimeout(showPopup, 5000); return; }
+      returnFocus = document.activeElement;
       overlay.classList.add('visible');
+      card.focus({ preventScroll: true });
       document.body.style.overflow = 'hidden';
     };
 
     const closePopup = () => {
       overlay.classList.remove('visible');
       document.body.style.overflow = '';
+      if (returnFocus && returnFocus.focus) returnFocus.focus({ preventScroll: true });
       // Re-engage every 60 seconds until they convert
       reEngageTimer = setTimeout(() => {
         if (!converted) showPopup();
       }, 60000);
     };
+
+    // Keyboard: Escape closes, Tab stays inside while open
+    overlay.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closePopup(); return; }
+      if (e.key !== 'Tab') return;
+      const f = [...overlay.querySelectorAll('button, input:not([type=hidden])')].filter(x => x.offsetParent);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1], at = document.activeElement;
+      if (e.shiftKey && (at === first || at === card)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && at === last) { e.preventDefault(); first.focus(); }
+    });
 
     // First appearance after 60 seconds
     setTimeout(showPopup, 60000);
@@ -202,9 +222,55 @@ document.addEventListener('DOMContentLoaded', () => {
         e.preventDefault();
         const offset = 90;
         const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
-        window.scrollTo({ top, behavior: 'smooth' });
+        const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top, behavior: calm ? 'auto' : 'smooth' });
+        // Move keyboard focus too, so Tab continues from the new place
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+        history.replaceState(null, '', a.getAttribute('href'));
       }
     });
   });
 
+});
+
+/* ── Tabs, menus and current page ─────────────────────────── */
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[role="tablist"]').forEach(list => {
+    const tabs = [...list.querySelectorAll('[role="tab"]')];
+    const pick = (t, focus) => {
+      tabs.forEach(x => {
+        const on = x === t;
+        x.setAttribute('aria-selected', on);
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) t.focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => pick(t));
+      t.addEventListener('keydown', e => {
+        const go = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (go === undefined) return;
+        e.preventDefault();
+        pick(tabs[(go + tabs.length) % tabs.length], true);
+      });
+    });
+    pick(tabs[0]);
+  });
+
+  const here = location.pathname.replace(/index\.html$/, '');
+  document.querySelectorAll('#nav a, .mobile-nav a, .where a').forEach(a => {
+    if (a.classList.contains('nav-logo') || a.hash) return;
+    if (new URL(a.href).pathname.replace(/index\.html$/, '') === here) a.setAttribute('aria-current', 'page');
+  });
+
+  // Escape closes the services menu and the phone menu
+  const drop = document.querySelector('.nav-dropdown'), burger = document.querySelector('.hamburger');
+  if (drop) ['mouseleave', 'focusout'].forEach(n => drop.addEventListener(n, () => drop.classList.remove('shut')));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (drop) drop.classList.add('shut');
+    if (burger && burger.getAttribute('aria-expanded') === 'true') { burger.click(); burger.focus(); }
+  });
 });

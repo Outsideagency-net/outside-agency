@@ -59,7 +59,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   ]
 }
 </script>
-  <link rel="stylesheet" href="../style.css?v=20261231">
+  <link rel="stylesheet" href="../style.css?v=20261231b">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -67,10 +67,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="../index.html" class="nav-logo">
-      <img src="../logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="../logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -90,10 +91,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="../blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="../schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="../index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -110,81 +113,70 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="../blog.html">Blog</a>
   <a href="../smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="../schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="../contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="../schedule.html" class="btn">Schedule a call</a>
+    <a href="../contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
 <!-- oa:nav:end --><div id="popup-placeholder"></div>
-<section class="page-hero">
-  <div class="container"><div class="page-hero-content">
-    <h1>Ads and landing pages people respond to</h1>
-    <div class="page-hero-ctas">
-      <a href="../schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-      <a href="../contact.html" class="btn btn-outline btn-lg">Request a callback</a>
-    </div>
-  </div></div>
-</section>
-<nav class="problems" aria-label="What seems to be the problem?"><ul>
-  <li><a href="../services/paid-search-management.html"><b>Ads</b><span>My ads cost too much</span></a></li>
-  <li aria-current=true><a href="../smart-lead-capture.html"><b>Website</b><span>People visit, nobody calls</span></a></li>
-  <li><a href="../services/ai-receptionist.html"><b>Phone</b><span>We miss calls</span></a></li>
-  <li><a href="../schedule.html"><b>Not sure</b><span>It's just slow</span></a></li>
-</ul></nav>
-<section class="section-light pad"><div class="container" style="max-width:860px;"><div >
+<main id="main" tabindex="-1">
+<section class="page-hero"><div class="container"><h1>Ads and pages people respond to</h1><p>Creative design made for the place it runs, and tested once it's live.</p><div class="cta-buttons"><a href="../schedule.html" class="btn">Schedule a call</a><a href="../contact.html" class="btn btn-line">Request a callback</a></div></div></section>
+<nav class="where" aria-label="Services by problem"><div class="container"><ul><li><a href="../services/paid-search-management.html"><b>Ads</b> Ads cost too much</a></li><li><a href="../smart-lead-capture.html" class=on><b>Website</b> Visitors don't call</a></li><li><a href="../services/ai-receptionist.html"><b>Phone</b> Calls get missed</a></li></ul></div></nav>
+<section class="pad"><div class="container split"><div>
   <h2>Creative that wins awards doesn't always win customers</h2>
-  <p style="font-size:1.15rem;margin-top:20px;">Beautiful creative that doesn't drive clicks is expensive decoration. Most SMBs get generic template work that doesn't reflect their brand, or bespoke creative that ignores the performance data. You need both: creative that converts and that you're proud to put your name on.</p>
+  <p>Beautiful creative that doesn't drive clicks is expensive decoration. Most small businesses get generic template work that doesn't reflect their brand, or bespoke creative that ignores the performance data. You need both: creative that converts and that you're proud to put your name on.</p>
 </div></div></section>
-<section class="section-dark pad"><div class="container">
-  <div class="section-header"><h2>What we aim for</h2></div>
+<section class="pad tint"><div class="container">
+  <div class="head"><h2>What we aim for</h2></div>
   <div class="outcomes-grid">
-    <div class="outcome-tile"><h4>Brand consistency</h4><p>Every ad, landing page, and asset looks like it came from the same serious company, not a patchwork of freelancer work.</p></div>
-    <div class="outcome-tile"><h4>Creative that converts</h4><p>Design decisions informed by data such as clicks, conversions, and engagement, not just what looks good in a presentation.</p></div>
-    <div class="outcome-tile"><h4>Speed</h4><p>Creative turnarounds built to match campaign launch timelines, not agency timelines. No 3-week waits for a static banner.</p></div>
-    <div class="outcome-tile"><h4>Channel-native assets</h4><p>Assets built specifically for the platform, not resized afterthoughts that look wrong in every feed they appear in.</p></div>
+    <div class="outcome-tile"><h3>Brand consistency</h3><p>Every ad, landing page, and asset looks like it came from the same serious company, not a patchwork of freelancer work.</p></div>
+    <div class="outcome-tile"><h3>Creative that converts</h3><p>Design decisions informed by data such as clicks, conversions, and engagement, not just what looks good in a presentation.</p></div>
+    <div class="outcome-tile"><h3>Speed</h3><p>Creative turnarounds built to match campaign launch timelines, not agency timelines. No 3-week waits for a static banner.</p></div>
+    <div class="outcome-tile"><h3>Channel-native assets</h3><p>Assets built specifically for the platform, not resized afterthoughts that look wrong in every feed they appear in.</p></div>
   </div>
 </div></section>
-<section class="section-light pad"><div class="container">
-  <div class="section-header"><h2>What you get</h2></div>
-  <div class="deliverables-grid">
-    <div class="deliverable-item"><span>Display and social ad creative (static and animated)</span></div>
-    <div class="deliverable-item"><span>Landing page design</span></div>
-    <div class="deliverable-item"><span>Video ad concept and scripting</span></div>
-    <div class="deliverable-item"><span>Brand asset development</span></div>
-    <div class="deliverable-item"><span>Email creative templates</span></div>
-    <div class="deliverable-item"><span>DOOH creative production</span></div>
-    <div class="deliverable-item"><span>Creative performance analysis</span></div>
-    <div class="deliverable-item"><span>Iterative creative testing framework</span></div>
-  </div>
+<section class="pad"><div class="container">
+  <div class="head"><h2>What you get</h2></div>
+  <ul class="plain-list">
+<li>Display and social ad creative (static and animated)</li>
+<li>Landing page design</li>
+<li>Video ad concept and scripting</li>
+<li>Brand asset development</li>
+<li>Email creative templates</li>
+<li>DOOH creative production</li>
+<li>Creative performance analysis</li>
+<li>Iterative creative testing framework</li>
+</ul>
 </div></section>
-<section class="section-light pad"><div class="container" style="max-width:860px;">
-  <div class="section-header"><h2>Frequently asked questions</h2></div>
+<section class="pad"><div class="container split">
+  <div class="head"><h2>Frequently asked questions</h2></div>
   <div class="faq-list">
-    <div class="faq-item"><button class="faq-q">Do you handle video production or just static creative?</button><div class="faq-a"><p>We handle concept, scripting, and creative direction for video. For production that requires a film crew, we coordinate with trusted production partners. We produce motion graphics and animated assets in-house.</p></div></div>
-    <div class="faq-item"><button class="faq-q">How many creative revisions are included?</button><div class="faq-a"><p>Our standard engagement includes two rounds of revisions per asset. We've found that more revisions usually indicate a brief problem, not a creative problem, so we spend time on the brief to get alignment before design begins.</p></div></div>
-    <div class="faq-item"><button class="faq-q">Can you work from our existing brand guidelines?</button><div class="faq-a"><p>Yes. We prefer to work within established brand guidelines where they exist. If your guidelines are outdated or incomplete, we can also help refine them as part of the engagement.</p></div></div>
-    <div class="faq-item"><button class="faq-q">How do you decide what creative to test?</button><div class="faq-a"><p>We use a structured testing framework: isolate one variable at a time (headline, image, CTA, format), run each variant until statistical significance is reached, then iterate based on what the data shows. No gut-feel decisions.</p></div></div>
-    <div class="faq-item"><button class="faq-q">Do you produce creative for all channels or only the ones you manage?</button><div class="faq-a"><p>We can produce creative for any digital channel. If you're running campaigns through another platform or agency, we can still supply channel-ready assets that meet spec requirements.</p></div></div>
+    <details><summary>Do you handle video production or just static creative?</summary><p>We handle concept, scripting, and creative direction for video. For production that requires a film crew, we coordinate with trusted production partners. We produce motion graphics and animated assets in-house.</p></details>
+    <details><summary>How many creative revisions are included?</summary><p>Our standard engagement includes two rounds of revisions per asset. We've found that more revisions usually indicate a brief problem, not a creative problem, so we spend time on the brief to get alignment before design begins.</p></details>
+    <details><summary>Can you work from our existing brand guidelines?</summary><p>Yes. We prefer to work within established brand guidelines where they exist. If your guidelines are outdated or incomplete, we can also help refine them as part of the engagement.</p></details>
+    <details><summary>How do you decide what creative to test?</summary><p>We use a structured testing framework: isolate one variable at a time (headline, image, CTA, format), run each variant until statistical significance is reached, then iterate based on what the data shows. No gut-feel decisions.</p></details>
+    <details><summary>Do you produce creative for all channels or only the ones you manage?</summary><p>We can produce creative for any digital channel. If you're running campaigns through another platform or agency, we can still supply channel-ready assets that meet spec requirements.</p></details>
   </div>
 </div></section>
-<section class="next-stop"><div class="container"><div><h2>Getting calls but missing some?</h2><p>Then look at the phone next.</p></div><a href="../services/ai-receptionist.html" class="btn btn-lg">See the AI receptionist</a></div></section>
-<section class="cta-block"><div class="container" style="position:relative;z-index:2;"><div >
-  <h2>Show us what you have now</h2>
-  <div class="cta-buttons"><a href="../schedule.html" class="btn btn-primary btn-lg">Schedule a call</a><a href="../contact.html" class="btn btn-outline btn-lg">Request a callback</a></div>
-  <p class="trust-line">Free audit included.</p>
-</div></div></section>
+<section class="next-stop"><div class="container"><div><h2>Getting calls but missing some?</h2><p>Then look at the phone next.</p></div><a href="../services/ai-receptionist.html" class="btn btn-white">See the AI receptionist</a></div></section>
+<section class="cta-block"><div class="container">
+  <div><h2>Show us what you have now</h2><p>The audit is free. Tell us what's going on and we'll tell you where we'd start.</p></div>
+  <div class="cta-side"><a href="tel:+19296849710" class="cta-tel"><span class="sr">Call </span>929 684 9710</a>
+  <div class="cta-buttons"><a href="../schedule.html" class="btn">Schedule a call</a><a href="../contact.html" class="btn btn-line">Request a callback</a></div></div>
+</div></section>
+</main>
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="../index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="../logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="../index.html" class="nav-logo">
+          <img src="../logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="../schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="../schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="../services/paid-search-management.html">Paid Search</a>
         <a href="../services/social-media-marketing.html">Social Media Marketing</a>
         <a href="../services/creative-design-agency.html">Creative Design</a>
@@ -196,20 +188,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="../smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="../about.html">About</a>
         <a href="../blog.html">Blog</a>
         <a href="../contact.html">Contact</a>
         <a href="../schedule.html">Schedule a call</a>
+        <a href="../privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="../schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -221,5 +214,5 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="../components.js?v=20261231"></script><script src="../main.js?v=20261231"></script>
+<script src="../components.js?v=20261231b"></script><script src="../main.js?v=20261231b"></script>
 </body></html>

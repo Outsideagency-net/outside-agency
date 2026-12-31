@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:url" content="https://outsideagency.net/schedule.html">
   <meta property="og:image" content="https://outsideagency.net/share.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261231">
+  <link rel="stylesheet" href="style.css?v=20261231b">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -28,10 +28,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -51,10 +52,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -71,71 +74,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="blog.html">Blog</a>
   <a href="smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="schedule.html" class="btn">Schedule a call</a>
+    <a href="contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
 <!-- oa:nav:end -->
 <div id="popup-placeholder"></div>
-
-<section class="section-dark" style="padding: calc(var(--nav-h) + 80px) 0 100px; min-height: 100vh;">
-  <div class="container" style="position:relative;z-index:2;">
-    <div class="schedule-layout">
-      <div class="schedule-info">
-        <h1>Let's talk about what's not working</h1>
-        <p>Book a free 30-minute strategy call. We'll look at your current campaigns, identify the gaps, and give you a clear picture of what results are realistic for your business.</p>
-        <div class="schedule-steps">
-          <div class="schedule-step">
-            <div class="schedule-step-content">
-              <h4>We listen first</h4>
-              <p>You tell us about your business, your current marketing, and what isn't working.</p>
-            </div>
-          </div>
-          <div class="schedule-step">
-            <div class="schedule-step-content">
-              <h4>We audit live</h4>
-              <p>If you're running ads, we'll pull up your account and look at it together on the call.</p>
-            </div>
-          </div>
-          <div class="schedule-step">
-            <div class="schedule-step-content">
-              <h4>We tell you the truth</h4>
-              <p>If we can't help, we'll say so. No pressure, no pitch. Just honest feedback.</p>
-            </div>
-          </div>
-          <div class="schedule-step">
-            <div class="schedule-step-content">
-              <h4>If it's a fit, we move fast</h4>
-              <p>No vague proposals. You get a clear plan with a timeline.</p>
-            </div>
-          </div>
-        </div>
-        <div style="margin-top:48px; padding:24px; border:1px solid #252525; background:var(--black-soft);">
-          <p style="margin:0;">30 minutes. No commitment. No pitch decks.<br>Just an honest conversation about your marketing.</p>
-        </div>
-      </div>
-      <div >
-        <!-- Calendly inline widget -->
-        <div class="calendly-inline-widget" data-url="https://calendly.com/outsideagency-marketing/30min?hide_gdpr_banner=1&primary_color=b8922a" style="min-width:320px;height:700px;"></div>
-        <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-      </div>
-    </div>
-  </div>
-</section>
-
+<main id="main" tabindex="-1">
+<section class="page-hero"><div class="container"><h1>Schedule a call</h1><p>It's free and takes 30 minutes. We'll look at your ads, your website and how your calls get answered.</p></div></section>
+<section class="pad"><div class="container duo">
+<div><h2>What happens on the call</h2><ol class="call-steps">
+<li><h3>We listen</h3><p>Tell us about your business, your marketing and what isn't working.</p></li>
+<li><h3>We look at it together</h3><p>If you're running ads, we'll pull up your account on the call.</p></li>
+<li><h3>We tell you what we think</h3><p>If we can't help, we'll say so.</p></li>
+<li><h3>You decide</h3><p>If it's a fit, you get a clear plan with a timeline.</p></li></ol>
+<p class="alt">Calendar not loading? Call <a href="tel:+19296849710">(929) 684-9710</a> or <a href="contact.html">ask us to call you</a>.</p></div>
+<div><h2 class="sr">Pick a time</h2><div class="calendly-inline-widget" data-url="https://calendly.com/outsideagency-marketing/30min?hide_gdpr_banner=1&primary_color=b8922a" style="min-width:300px;height:720px;"></div>
+        <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script></div>
+</div></section>
+</main>
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="index.html" class="nav-logo">
+          <img src="logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="services/paid-search-management.html">Paid Search</a>
         <a href="services/social-media-marketing.html">Social Media Marketing</a>
         <a href="services/creative-design-agency.html">Creative Design</a>
@@ -147,20 +117,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
         <a href="schedule.html">Schedule a call</a>
+        <a href="privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -172,7 +143,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="components.js?v=20261231"></script>
-<script src="main.js?v=20261231"></script>
+<script src="components.js?v=20261231b"></script>
+<script src="main.js?v=20261231b"></script>
 </body>
 </html>

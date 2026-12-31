@@ -23,7 +23,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       --accent-light: #e2c47a;
       --text: #f0ede6;
       --text-muted: #888;
-      --text-dim: #444;
+      --text-dim: #9a9a9a;
       --error: #d95f5f;
       --success: #52b788;
     }
@@ -476,7 +476,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="two-col">
         <div class="field" id="f-industry">
           <label class="ql">Industry / Business Type <span class="req">*</span></div>
-          <select name="industry">
+          <select aria-label="Industry" name="industry">
             <option value="" disabled selected>Select one</option>
             <option>Restaurant / Food & Beverage</option>
             <option>Retail (Brick & Mortar)</option>
@@ -506,7 +506,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="two-col">
         <div class="field" id="f-locations-count">
           <label class="ql">Number of Locations</label>
-          <select name="locations_count">
+          <select aria-label="Number of locations" name="locations_count">
             <option value="" disabled selected>Select one</option>
             <option>1</option>
             <option>2–5</option>
@@ -517,7 +517,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="field" id="f-biz-size">
           <label class="ql">Business Size</label>
-          <select name="biz_size">
+          <select aria-label="Biz size" name="biz_size">
             <option value="" disabled selected>Select one</option>
             <option>Solo / Owner-operated</option>
             <option>2–10 employees</option>
@@ -734,7 +734,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="field" id="f-referral">
         <label class="ql">How did you hear about Outside Agency?</label>
-        <select name="referral">
+        <select aria-label="Referral" name="referral">
           <option value="" disabled selected>Select one</option>
           <option>Referral from a colleague or peer</option>
           <option>LinkedIn</option>

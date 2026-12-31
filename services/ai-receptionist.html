@@ -61,7 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   ]
 }
 </script>
-  <link rel="stylesheet" href="../style.css?v=20261231">
+  <link rel="stylesheet" href="../style.css?v=20261231b">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -69,10 +69,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="../index.html" class="nav-logo">
-      <img src="../logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="../logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -92,10 +93,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="../blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="../schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="../index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -112,131 +115,107 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="../blog.html">Blog</a>
   <a href="../smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="../schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="../contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="../schedule.html" class="btn">Schedule a call</a>
+    <a href="../contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
 <!-- oa:nav:end -->
 <div id="popup-placeholder"></div>
+<main id="main" tabindex="-1">
 
-<section class="page-hero">
-  <div class="container">
-    <div class="page-hero-content">
-      <h1>An AI receptionist that answers every call and books the job</h1>
-      <p>Paid search and social make your phone ring. Our AI receptionist makes sure someone picks up, every time, and turns the call into an appointment.</p>
-      <div class="page-hero-ctas">
-        <a href="../schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-        <a href="mailto:marketing@outsideagency.net?subject=AI%20Receptionist" class="btn btn-outline btn-lg">Email Us</a>
-      </div>
-    </div>
-  </div>
-</section>
-<nav class="problems" aria-label="What seems to be the problem?"><ul>
-  <li><a href="../services/paid-search-management.html"><b>Ads</b><span>My ads cost too much</span></a></li>
-  <li><a href="../smart-lead-capture.html"><b>Website</b><span>People visit, nobody calls</span></a></li>
-  <li aria-current=true><a href="../services/ai-receptionist.html"><b>Phone</b><span>We miss calls</span></a></li>
-  <li><a href="../schedule.html"><b>Not sure</b><span>It's just slow</span></a></li>
-</ul></nav>
-<section class="section-light pad">
-  <div class="container" style="max-width:860px;">
-    <div >
+<section class="page-hero"><div class="container"><h1>An AI receptionist that answers every call</h1><p>It picks up day or night, books the appointment and sends urgent calls to your team.</p><div class="cta-buttons"><a href="../schedule.html" class="btn">Schedule a call</a><a href="../contact.html" class="btn btn-line">Request a callback</a></div></div></section>
+<nav class="where" aria-label="Services by problem"><div class="container"><ul><li><a href="../services/paid-search-management.html"><b>Ads</b> Ads cost too much</a></li><li><a href="../smart-lead-capture.html"><b>Website</b> Visitors don't call</a></li><li><a href="../services/ai-receptionist.html" class=on><b>Phone</b> Calls get missed</a></li></ul></div></nav>
+<section class="pad">
+  <div class="container split">
+    <div>
       <h2>A missed call is a wasted click</h2>
-      <p style="font-size:1.15rem;margin-top:20px;">It's easy to lose leads at the phone. Calls come in while the team is on a job, after hours, or on a busy line. A lot of callers won't leave a voicemail. They try the next company on the list. Every missed call is ad spend that never had a chance to pay off.</p>
+      <p>It's easy to lose leads at the phone. Calls come in while the team is on a job, after hours, or on a busy line. A lot of callers won't leave a voicemail. They try the next company on the list. Every missed call is ad spend that never had a chance to pay off.</p>
     </div>
   </div>
 </section>
 
-<section class="section-dark pad">
+<section class="pad tint">
   <div class="container">
-    <div class="section-header">
+    <div class="head">
       <h2>What it does</h2>
     </div>
     <div class="outcomes-grid">
-      <div class="outcome-tile"><h4>Answers every call</h4><p>A natural sounding voice picks up right away, day or night, so callers reach a real conversation instead of a voicemail box.</p></div>
-      <div class="outcome-tile"><h4>Books appointments</h4><p>It checks your availability, offers times, and puts the appointment on your calendar while the caller is still on the line.</p></div>
-      <div class="outcome-tile"><h4>Routes what matters</h4><p>Emergencies and high value calls can be sent straight to your team, while routine questions are handled for you.</p></div>
-      <div class="outcome-tile"><h4>Built around your business</h4><p>Your services, service area, hours, and way of speaking are set up for your company, not a generic script.</p></div>
+      <div class="outcome-tile"><h3>Answers every call</h3><p>A natural sounding voice picks up right away, day or night, so callers reach a real conversation instead of a voicemail box.</p></div>
+      <div class="outcome-tile"><h3>Books appointments</h3><p>It checks your availability, offers times, and puts the appointment on your calendar while the caller is still on the line.</p></div>
+      <div class="outcome-tile"><h3>Routes what matters</h3><p>Emergencies and high value calls can be sent straight to your team, while routine questions are handled for you.</p></div>
+      <div class="outcome-tile"><h3>Built around your business</h3><p>Your services, service area, hours, and way of speaking are set up for your company, not a generic script.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section-light pad">
+<section class="pad">
   <div class="container">
-    <div class="section-header">
+    <div class="head">
       <h2>How we set it up</h2>
     </div>
-    <div class="deliverables-grid">
-      <div class="deliverable-item"><span>1. We learn your services, hours, and booking rules</span></div>
-      <div class="deliverable-item"><span>2. We configure the voice agent and connect your calendar</span></div>
-      <div class="deliverable-item"><span>3. We set routing rules for emergencies and transfers</span></div>
-      <div class="deliverable-item"><span>4. We test it with real call scenarios before launch</span></div>
-      <div class="deliverable-item"><span>5. You go live and review call outcomes with us</span></div>
-      <div class="deliverable-item"><span>6. We refine the script and rules as calls come in</span></div>
-    </div>
-  </div>
-</section>
+    <ol class="plain-list num">
+<li>We learn your services, hours, and booking rules</li>
+<li>We configure the voice agent and connect your calendar</li>
+<li>We set routing rules for emergencies and transfers</li>
+<li>We test it with real call scenarios before launch</li>
+<li>You go live and review call outcomes with us</li>
+<li>We refine the script and rules as calls come in</li>
+</ol>
+</div></section>
 
-<section class="section-mid pad">
-  <div class="container" style="max-width:860px;">
-    <div class="section-header">
+<section class="pad tint">
+  <div class="container split">
+    <div class="head">
       <h2>Built for local service businesses</h2>
     </div>
-    <p  style="font-size:1.05rem;line-height:1.75;color:var(--gray-mid);">Home services, HVAC, plumbing, electrical, beauty, and other appointment driven businesses where the phone is the main way customers reach you. It works best alongside paid search and Local Services Ads, since those channels send high intent callers who expect an answer.</p>
+    <p>Home services, HVAC, plumbing, electrical, beauty, and other appointment driven businesses where the phone is the main way customers reach you. It works best alongside paid search and Local Services Ads, since those channels send high intent callers who expect an answer.</p>
   </div>
 </section>
 
-<section class="section-light pad">
-  <div class="container" style="max-width:860px;">
-    <div class="section-header"><h2>Frequently asked questions</h2></div>
+<section class="pad">
+  <div class="container split">
+    <div class="head"><h2>Frequently asked questions</h2></div>
     <div class="faq-list">
-      <div class="faq-item"><button class="faq-q">Will callers know they are talking to an AI?</button><div class="faq-a"><p>The voice is natural and conversational, but we recommend being upfront with callers. We can set a short greeting that makes it clear, and most callers care more about getting booked quickly than who answered.</p></div></div>
-      <div class="faq-item"><button class="faq-q">What happens with emergencies or calls it can't handle?</button><div class="faq-a"><p>We set rules for these during setup. Urgent calls can be transferred to a live person, and anything the agent cannot resolve can be captured as a message and sent to your team right away.</p></div></div>
-      <div class="faq-item"><button class="faq-q">Does it work with my calendar?</button><div class="faq-a"><p>We start with Google Calendar for booking. If you use another scheduling tool, tell us on the call and we will let you know what is possible.</p></div></div>
-      <div class="faq-item"><button class="faq-q">How much does it cost?</button><div class="faq-a"><p>Pricing depends on your call volume and how much setup your business needs, so we scope it with you on a call. There is no pressure and no commitment to talk it through.</p></div></div>
-      <div class="faq-item"><button class="faq-q">Can I use it with my existing phone number?</button><div class="faq-a"><p>In most cases yes. We can forward calls from your current number, either all the time or only when your team is busy or after hours. We confirm the exact setup with you before launch.</p></div></div>
+      <details><summary>Will callers know they are talking to an AI?</summary><p>The voice is natural and conversational, but we recommend being upfront with callers. We can set a short greeting that makes it clear, and most callers care more about getting booked quickly than who answered.</p></details>
+      <details><summary>What happens with emergencies or calls it can't handle?</summary><p>We set rules for these during setup. Urgent calls can be transferred to a live person, and anything the agent cannot resolve can be captured as a message and sent to your team right away.</p></details>
+      <details><summary>Does it work with my calendar?</summary><p>We start with Google Calendar for booking. If you use another scheduling tool, tell us on the call and we will let you know what is possible.</p></details>
+      <details><summary>How much does it cost?</summary><p>Pricing depends on your call volume and how much setup your business needs, so we scope it with you on a call. There is no pressure and no commitment to talk it through.</p></details>
+      <details><summary>Can I use it with my existing phone number?</summary><p>In most cases yes. We can forward calls from your current number, either all the time or only when your team is busy or after hours. We confirm the exact setup with you before launch.</p></details>
     </div>
   </div>
 </section>
 
-<section class="section-light" style="padding-bottom:80px;">
-  <div class="container" style="max-width:860px;">
-    <h3>Related services</h3>
+<section class="related-row">
+  <div class="container split">
+    <h2>Related services</h2>
   <div class="related">
-      <a href="paid-search-management.html" class="btn btn-outline-dark btn-sm">Paid Search</a>
-      <a href="social-media-marketing.html" class="btn btn-outline-dark btn-sm">Social Media Marketing</a>
-      <a href="../smart-lead-capture.html" class="btn btn-outline-dark btn-sm">Smart Lead Capture</a>
+      <a href="paid-search-management.html" class="btn btn-line btn-sm">Paid Search</a>
+      <a href="social-media-marketing.html" class="btn btn-line btn-sm">Social Media Marketing</a>
+      <a href="../smart-lead-capture.html" class="btn btn-line btn-sm">Smart Lead Capture</a>
     </div>
   </div>
 </section>
 
-<section class="next-stop"><div class="container"><div><h2>Answering every call and still slow?</h2><p>Then look at the ads next.</p></div><a href="../services/paid-search-management.html" class="btn btn-lg">See paid search</a></div></section>
-<section class="cta-block">
-  <div class="container" style="position:relative;z-index:2;">
-    <div >
-      <h2>Tell us how your calls get answered today</h2>
-      <p>Tell us how your calls are handled today and we will show you where an AI receptionist fits.</p>
-      <div class="cta-buttons">
-        <a href="../schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-        <a href="../contact.html" class="btn btn-outline btn-lg">Request a callback</a>
-      </div>
-      <p class="trust-line">Free consultation.</p>
-    </div>
-  </div>
-</section>
-
+<section class="next-stop"><div class="container"><div><h2>Answering every call and still slow?</h2><p>Then look at the ads next.</p></div><a href="../services/paid-search-management.html" class="btn btn-white">See paid search</a></div></section>
+<section class="cta-block"><div class="container">
+  <div><h2>Tell us how your calls get answered today</h2><p>The audit is free. Tell us what's going on and we'll tell you where we'd start.</p></div>
+  <div class="cta-side"><a href="tel:+19296849710" class="cta-tel"><span class="sr">Call </span>929 684 9710</a>
+  <div class="cta-buttons"><a href="../schedule.html" class="btn">Schedule a call</a><a href="../contact.html" class="btn btn-line">Request a callback</a></div></div>
+</div></section>
+</main>
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="../index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="../logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="../index.html" class="nav-logo">
+          <img src="../logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="../schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="../schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="../services/paid-search-management.html">Paid Search</a>
         <a href="../services/social-media-marketing.html">Social Media Marketing</a>
         <a href="../services/creative-design-agency.html">Creative Design</a>
@@ -248,20 +227,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="../smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="../about.html">About</a>
         <a href="../blog.html">Blog</a>
         <a href="../contact.html">Contact</a>
         <a href="../schedule.html">Schedule a call</a>
+        <a href="../privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="../schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -273,7 +253,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="../components.js?v=20261231"></script>
-<script src="../main.js?v=20261231"></script>
+<script src="../components.js?v=20261231b"></script>
+<script src="../main.js?v=20261231b"></script>
 </body>
 </html>

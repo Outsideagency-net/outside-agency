@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:url" content="https://outsideagency.net/contact.html">
   <meta property="og:image" content="https://outsideagency.net/share.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261231">
+  <link rel="stylesheet" href="style.css?v=20261231b">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -28,10 +28,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -51,10 +52,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -71,92 +74,50 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="blog.html">Blog</a>
   <a href="smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="schedule.html" class="btn">Schedule a call</a>
+    <a href="contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
 <!-- oa:nav:end -->
 <div id="popup-placeholder"></div>
-
-<section class="section-dark" style="padding: calc(var(--nav-h) + 80px) 0 100px; min-height:100vh;">
-  <div class="container" style="position:relative;z-index:2;">
-    <div class="form-layout">
-      <div class="form-info">
-        <h1>Let's talk</h1>
-        <p>Fill in the form and we'll reach out within one business day. No auto-responders, no sales scripts. Just a real conversation about your marketing.</p>
-        <div class="contact-detail"><span>Email: <strong>marketing@outsideagency.net</strong></span></div>
-        <div class="contact-detail"><span>Phone: <a href="tel:+19296849710" style="color:var(--gold);"><strong>(929) 684-9710</strong></a></span></div>
-        <div class="contact-detail"><span>Office: <strong>900 Fulton Street, Farmingdale, NY 11735</strong></span></div>
-        <div class="contact-detail"><span>Service area: <strong>Worldwide</strong></span></div>
-        <div class="contact-detail"><span>We'll call you. <a href="schedule.html" style="color:var(--gold);">Schedule here</a> or use the form</span></div>
-        <div style="margin-top:40px;padding:24px;border:1px solid #252525;background:var(--black-soft);">
-          <p style="font-size:1rem;margin:0;color:var(--gray-mid);line-height:1.7;">Prefer to jump straight to a call? <a href="schedule.html" style="color:var(--gold);font-weight:600;">Book your free audit here →</a></p>
-        </div>
-      </div>
-      <div >
-        <div class="form-card">
-          <h3>Request a callback</h3>
-          <form id="contact-form" action="https://formspree.io/f/xlgwypwn" method="POST">
-            <input type="hidden" name="_subject" value="New callback request — Outside Agency">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="cb-1">First Name *</label>
-                <input id="cb-1" type="text" name="first_name" placeholder="Jane" required>
-              </div>
-              <div class="form-group">
-                <label for="cb-2">Last Name *</label>
-                <input id="cb-2" type="text" name="last_name" placeholder="Smith" required>
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="cb-3">Business Email *</label>
-              <input id="cb-3" type="email" name="email" placeholder="your@businessemail.com" required>
-            </div>
-            <div class="form-group">
-              <label for="cb-4">Phone Number *</label>
-              <input id="cb-4" type="tel" name="phone" placeholder="Best number to reach you" required>
-            </div>
-            <div class="form-group">
-              <label for="cb-5">Best Time to Reach You</label>
-              <select id="cb-5" name="best_time">
-                <option value="">Select a time</option>
-                <option>Morning (8am–12pm)</option>
-                <option>Afternoon (12pm–5pm)</option>
-                <option>Evening (5pm–8pm)</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="cb-6">Message (Optional)</label>
-              <textarea id="cb-6" name="message" placeholder="Tell us a bit about your business and what you need help with."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Request my callback</button>
-            <p class="form-privacy">We don't share your information. Ever.</p>
-          </form>
-          <div id="form-success" style="display:none;text-align:center;padding:60px 20px;">
-            <div style="font-size:3rem;margin-bottom:16px;">✓</div>
-            <h3 style="color:var(--gold);margin-bottom:12px;">Got it!</h3>
-            <p style="color:var(--gray-dark);">We'll be in touch within one business day.</p>
-            <a href="index.html" class="btn btn-outline-dark" style="margin-top:24px;display:inline-flex;">Back to Home</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
+<main id="main" tabindex="-1">
+<section class="page-hero"><div class="container"><h1>Request a callback</h1><p>Tell us how to reach you. We'll call within one business day.</p></div></section>
+<section class="pad"><div class="container duo">
+<div><h2>Other ways to reach us</h2><dl class="reach">
+<dt>Phone</dt><dd><a href="tel:+19296849710">(929) 684-9710</a></dd>
+<dt>Email</dt><dd><a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a></dd>
+<dt>Pick a time</dt><dd><a href="schedule.html">Schedule a 30-minute call</a></dd>
+<dt>Office</dt><dd>900 Fulton Street<br>Farmingdale, NY 11735</dd></dl></div>
+<div class="form-card">
+<h2>Your details</h2>
+<form id="contact-form" action="https://formspree.io/f/xlgwypwn" method="POST">
+<input type="hidden" name="_subject" value="New callback request — Outside Agency">
+<p class="req">Every field is required unless it says optional.</p>
+<div class="form-row"><div class="form-group"><label for="cb-1">First name</label><input id="cb-1" type="text" name="first_name" autocomplete="given-name" required></div><div class="form-group"><label for="cb-2">Last name</label><input id="cb-2" type="text" name="last_name" autocomplete="family-name" required></div></div>
+<div class="form-group"><label for="cb-3">Business email</label><input id="cb-3" type="email" name="email" autocomplete="email" required></div>
+<div class="form-group"><label for="cb-4">Phone number</label><input id="cb-4" type="tel" name="phone" autocomplete="tel" required></div>
+<div class="form-group"><label for="cb-5">Best time to call (optional)</label><select id="cb-5" name="best_time"><option value="">Any time</option><option>Morning (8am–12pm)</option><option>Afternoon (12pm–5pm)</option><option>Evening (5pm–8pm)</option></select></div>
+<div class="form-group"><label for="cb-6">What's going on? (optional)</label><textarea id="cb-6" name="message" rows="4"></textarea></div>
+<p id="form-error" class="form-error" role="alert"></p>
+<button type="submit" class="btn">Request a callback</button>
+<p class="form-privacy">We use your details to reply to you. See our <a href="privacy-policy.html">privacy policy</a>.</p>
+</form>
+<div id="form-success" tabindex="-1" hidden><h3>Got it</h3><p>We'll be in touch within one business day.</p><a href="index.html" class="btn">Back to home</a></div>
+</div></div></section>
+</main>
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="index.html" class="nav-logo">
+          <img src="logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="services/paid-search-management.html">Paid Search</a>
         <a href="services/social-media-marketing.html">Social Media Marketing</a>
         <a href="services/creative-design-agency.html">Creative Design</a>
@@ -168,20 +129,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
         <a href="schedule.html">Schedule a call</a>
+        <a href="privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -193,36 +155,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="components.js?v=20261231"></script>
-<script src="main.js?v=20261231"></script>
+<script src="components.js?v=20261231b"></script>
+<script src="main.js?v=20261231b"></script>
 <script>
-const form = document.getElementById('contact-form');
-const success = document.getElementById('form-success');
-if (form) {
-  form.addEventListener('submit', async function(e) {
+(function () {
+  const form = document.getElementById('contact-form'), done = document.getElementById('form-success'), err = document.getElementById('form-error');
+  const btn = form.querySelector('button[type="submit"]'), label = btn.textContent;
+  form.addEventListener('submit', async function (e) {
     e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        form.style.display = 'none';
-        success.style.display = 'block';
-      } else {
-        btn.textContent = "That didn't send. Try again";
-        btn.disabled = false;
-      }
-    } catch {
-      btn.textContent = "That didn't send. Try again";
-      btn.disabled = false;
-    }
+    err.textContent = ''; btn.textContent = 'Sending...'; btn.disabled = true;
+    let ok = false;
+    try { ok = (await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })).ok; } catch (x) {}
+    if (ok) { form.hidden = true; done.hidden = false; done.focus(); return; }
+    btn.textContent = label; btn.disabled = false;
+    err.textContent = "Your request didn't send. Try again, or call (929) 684-9710.";
   });
-}
+})();
 </script>
 </body>
 </html>

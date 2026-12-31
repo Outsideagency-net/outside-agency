@@ -16,17 +16,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:description" content="Paid search, social media, creative, content, programmatic, connected TV, digital out of home, and an AI receptionist. Eight services from one performance marketing agency.">
   <meta property="og:url" content="https://outsideagency.net/services.html">
   <meta property="og:image" content="https://outsideagency.net/share.png">
-  <meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css?v=20261231"></head>
+  <meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css?v=20261231b"></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GNFLQCX"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- oa:nav:start -->
-<nav id="nav">
+<a class="skip" href="#main">Skip to main content</a>
+<nav id="nav" aria-label="Main">
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
+      <img src="logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242"><span aria-hidden="true">Outside Agency</span>
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -46,10 +47,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="blog.html">Blog</a>
     </div>
     <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
-    <button class="hamburger" aria-expanded="false">Menu</button>
+    <a href="schedule.html" class="btn btn-sm nav-cta">Schedule a call</a>
+    <a href="tel:+19296849710" class="btn btn-sm nav-call" aria-label="Call (929) 684-9710">Call</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
 </nav>
-<nav class="mobile-nav">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="index.html">Home</a>
   <div class="mobile-nav-group-label">Services</div>
   <div class="mobile-nav-sub">
@@ -66,49 +69,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="blog.html">Blog</a>
   <a href="smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta">
-    <a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
-    <a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a>
+    <a href="schedule.html" class="btn">Schedule a call</a>
+    <a href="contact.html" class="btn btn-line">Request a callback</a>
   </div>
 </nav>
-<!-- oa:nav:end --><div id="popup-placeholder"></div>
-<section class="page-hero"><div class="container"><div class="page-hero-content">
-<h1>Start with what's broken</h1>
-<p>You probably don't need all of this. Pick the part that's costing you work.</p>
-</div></div></section>
-<section class="group"><h2>Ads</h2><div>
-  <a href="services/paid-search-management.html"><strong>Paid search</strong><span>Google Ads and Local Services Ads for people who are ready to hire.</span></a>
-  <a href="services/social-media-marketing.html"><strong>Social media marketing</strong><span>Meta and TikTok campaigns built for leads and purchases.</span></a>
-  <a href="services/connected-tv-advertising.html"><strong>Connected TV</strong><span>TV ads shown to streaming households in your service area.</span></a>
-  <a href="services/programmatic-advertising.html"><strong>Programmatic advertising</strong><span>Display, video and audio ads aimed by location and interest.</span></a>
-  <a href="services/digital-out-of-home-advertising.html"><strong>Digital out of home</strong><span>Your ads on digital billboards, transit screens and venue displays.</span></a>
-</div></section>
-<section class="group"><h2>Website</h2><div>
-  <a href="smart-lead-capture.html"><strong>Smart Lead Capture</strong><span>An easy way for visitors to reach you before they leave. It comes with every service we manage.</span></a>
-  <a href="services/creative-design-agency.html"><strong>Creative design</strong><span>Ads and landing pages made for the channel they run on.</span></a>
-  <a href="services/content-creation-services.html"><strong>Content creation</strong><span>Pages, posts and emails built around what your customers search for.</span></a>
-</div></section>
-<section class="group"><h2>Phone</h2><div>
-  <a href="services/ai-receptionist.html"><strong>AI receptionist</strong><span>Answers calls, books appointments and sends urgent calls to your team.</span></a>
-</div></section>
+<!-- oa:nav:end -->
+<div id="popup-placeholder"></div>
+<main id="main" tabindex="-1">
+<section class="page-hero"><div class="container"><h1>What we do</h1><p>You probably don't need all of it. Start with the part that's costing you work.</p></div></section>
+<section class="pad"><div class="container"><h2 class="sr">All services</h2><ul class="service-grid">
+    <li><a href="services/paid-search-management.html"><h3>Paid search</h3><p>Google Ads and Local Services Ads for people who are ready to hire.</p></a></li>
+    <li><a href="smart-lead-capture.html"><h3>Smart Lead Capture</h3><p>A simple way for visitors to reach you before they leave.</p></a></li>
+    <li><a href="services/ai-receptionist.html"><h3>AI receptionist</h3><p>Answers calls, books appointments and sends urgent calls to your team.</p></a></li>
+    <li><a href="services/social-media-marketing.html"><h3>Social media</h3><p>Facebook, Instagram and TikTok ads built for leads and sales.</p></a></li>
+    <li><a href="services/connected-tv-advertising.html"><h3>Connected TV</h3><p>TV ads shown to streaming households in your service area.</p></a></li>
+    <li><a href="services/programmatic-advertising.html"><h3>Programmatic ads</h3><p>Display, video and audio ads aimed by location and interest.</p></a></li>
+    <li><a href="services/digital-out-of-home-advertising.html"><h3>Digital billboards</h3><p>Your ads on digital billboards, transit screens and venue displays.</p></a></li>
+    <li><a href="services/creative-design-agency.html"><h3>Creative design</h3><p>Ads and landing pages made for the place they run.</p></a></li>
+    <li><a href="services/content-creation-services.html"><h3>Content</h3><p>Pages, posts and emails about what your customers search for.</p></a></li>
+  </ul></div></section>
 <section class="cta-block"><div class="container">
-  <h2>Can't tell which one it is?</h2>
-  <p>That's common. Book a free audit and we'll look at all three with you.</p>
-  <div class="cta-buttons"><a href="schedule.html" class="btn btn-primary btn-lg">Schedule a call</a><a href="contact.html" class="btn btn-outline btn-lg">Request a callback</a></div>
+  <div><h2>Not sure which one?</h2><p>Book a free audit. We'll look at your ads, website and phone with you.</p></div>
+  <div class="cta-side"><a href="tel:+19296849710" class="cta-tel"><span class="sr">Call </span>929 684 9710</a>
+  <div class="cta-buttons"><a href="schedule.html" class="btn">Schedule a call</a><a href="contact.html" class="btn btn-line">Request a callback</a></div></div>
 </div></section>
-
+</main>
 <!-- oa:footer:start -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:4px;">
-          <img src="logo-white.png" alt="Outside Agency" class="footer-logo-img">
+        <a href="index.html" class="nav-logo">
+          <img src="logo-white.png" alt="Outside Agency home" class="footer-logo-img" width="777" height="784" loading="lazy">
         </a>
         <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
-        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
+        <a href="schedule.html" class="btn btn-bronze btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
-        <h5>Services</h5>
+        <h2>Services</h2>
         <a href="services/paid-search-management.html">Paid Search</a>
         <a href="services/social-media-marketing.html">Social Media Marketing</a>
         <a href="services/creative-design-agency.html">Creative Design</a>
@@ -120,20 +118,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="smart-lead-capture.html">Smart Lead Capture</a>
       </div>
       <div class="footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
         <a href="schedule.html">Schedule a call</a>
+        <a href="privacy-policy.html">Privacy policy</a>
       </div>
       <div class="footer-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
+        <address>900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p>Serving clients worldwide</p>
         <a href="schedule.html">Book a free audit</a>
-        <p>Free audit included.</p>
+        
       </div>
     </div>
     <div class="footer-bottom">
@@ -145,5 +144,5 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 <!-- oa:footer:end -->
-<script src="components.js?v=20261231"></script><script src="main.js?v=20261231"></script>
+<script src="components.js?v=20261231b"></script><script src="main.js?v=20261231b"></script>
 </body></html>

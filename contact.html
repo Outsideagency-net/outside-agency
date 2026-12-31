@@ -47,12 +47,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="services/ai-receptionist.html">AI Receptionist</a>
         </div>
       </div>
+      <a href="smart-lead-capture.html">Smart Lead Capture</a>
       <a href="about.html">About</a>
       <a href="blog.html">Blog</a>
     </div>
     <div class="nav-actions">
-      <a href="contact.html" class="btn btn-outline btn-sm">Request a Callback</a>
-      <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a Call</a>
+      <a href="contact.html" class="btn btn-outline btn-sm">Request a callback</a>
+      <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
     </div>
     <button class="hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -67,65 +68,63 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="services/social-media-marketing.html">Social Media Marketing</a>
     <a href="services/creative-design-agency.html">Creative Design</a>
     <a href="services/content-creation-services.html">Content Creation</a>
-    <a href="services/programmatic-advertising.html">Programmatic</a>
+    <a href="services/programmatic-advertising.html">Programmatic Advertising</a>
     <a href="services/connected-tv-advertising.html">Connected TV</a>
-    <a href="services/digital-out-of-home-advertising.html">DOOH</a>
+    <a href="services/digital-out-of-home-advertising.html">Digital Out of Home</a>
     <a href="services/ai-receptionist.html">AI Receptionist</a>
   </div>
   <a href="about.html">About</a>
   <a href="blog.html">Blog</a>
   <a href="smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta" style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
-    <a href="schedule.html" class="btn btn-primary btn-lg" style="justify-content:center;">Schedule a Call</a>
-    <a href="contact.html" class="btn btn-outline btn-lg" style="justify-content:center;">Request a Callback</a>
+    <a href="schedule.html" class="btn btn-primary btn-lg" style="justify-content:center;">Schedule a call</a>
+    <a href="contact.html" class="btn btn-outline btn-lg" style="justify-content:center;">Request a callback</a>
   </div>
 </nav>
 <!-- oa:nav:end -->
 <div id="popup-placeholder"></div>
 
 <section class="section-dark" style="padding: calc(var(--nav-h) + 80px) 0 100px; min-height:100vh;">
-  <div class="hero-glow"></div>
   <div class="container" style="position:relative;z-index:2;">
     <div class="form-layout">
-      <div class="form-info fade-up">
-        <span class="eyebrow">Get In Touch</span>
-        <h1>Let's Talk.</h1>
-        <p>Fill in the form and we'll reach out within one business day. No auto-responders, no sales scripts — just a real conversation about your marketing.</p>
+      <div class="form-info">
+        <h1>Let's talk</h1>
+        <p>Fill in the form and we'll reach out within one business day. No auto-responders, no sales scripts. Just a real conversation about your marketing.</p>
         <div class="contact-detail"><span>Email: <strong>marketing@outsideagency.net</strong></span></div>
         <div class="contact-detail"><span>Phone: <a href="tel:+19296849710" style="color:var(--gold);"><strong>(929) 684-9710</strong></a></span></div>
         <div class="contact-detail"><span>Office: <strong>900 Fulton Street, Farmingdale, NY 11735</strong></span></div>
         <div class="contact-detail"><span>Service area: <strong>Worldwide</strong></span></div>
-        <div class="contact-detail"><span>We'll call you — <a href="schedule.html" style="color:var(--gold);">schedule here</a> or use the form</span></div>
+        <div class="contact-detail"><span>We'll call you. <a href="schedule.html" style="color:var(--gold);">Schedule here</a> or use the form</span></div>
         <div style="margin-top:40px;padding:24px;border:1px solid #252525;background:var(--black-soft);">
-          <p style="font-size:0.85rem;color:var(--gray-mid);line-height:1.7;">Prefer to jump straight to a call? <a href="schedule.html" style="color:var(--gold);font-weight:600;">Book your free audit here →</a></p>
+          <p style="font-size:1rem;margin:0;color:var(--gray-mid);line-height:1.7;">Prefer to jump straight to a call? <a href="schedule.html" style="color:var(--gold);font-weight:600;">Book your free audit here →</a></p>
         </div>
       </div>
-      <div class="fade-up fade-up-delay-1">
+      <div >
         <div class="form-card">
-          <h3>Request a Callback</h3>
+          <h3>Request a callback</h3>
           <form id="contact-form" action="https://formspree.io/f/xlgwypwn" method="POST">
             <input type="hidden" name="_subject" value="New callback request — Outside Agency">
             <div class="form-row">
               <div class="form-group">
-                <label>First Name *</label>
-                <input type="text" name="first_name" placeholder="Jane" required>
+                <label for="cb-1">First Name *</label>
+                <input id="cb-1" type="text" name="first_name" placeholder="Jane" required>
               </div>
               <div class="form-group">
-                <label>Last Name *</label>
-                <input type="text" name="last_name" placeholder="Smith" required>
+                <label for="cb-2">Last Name *</label>
+                <input id="cb-2" type="text" name="last_name" placeholder="Smith" required>
               </div>
             </div>
             <div class="form-group">
-              <label>Business Email *</label>
-              <input type="email" name="email" placeholder="your@businessemail.com" required>
+              <label for="cb-3">Business Email *</label>
+              <input id="cb-3" type="email" name="email" placeholder="your@businessemail.com" required>
             </div>
             <div class="form-group">
-              <label>Phone Number *</label>
-              <input type="tel" name="phone" placeholder="Best number to reach you">
+              <label for="cb-4">Phone Number *</label>
+              <input id="cb-4" type="tel" name="phone" placeholder="Best number to reach you" required>
             </div>
             <div class="form-group">
-              <label>Best Time to Reach You</label>
-              <select name="best_time">
+              <label for="cb-5">Best Time to Reach You</label>
+              <select id="cb-5" name="best_time">
                 <option value="">Select a time</option>
                 <option>Morning (8am–12pm)</option>
                 <option>Afternoon (12pm–5pm)</option>
@@ -133,10 +132,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </select>
             </div>
             <div class="form-group">
-              <label>Message (Optional)</label>
-              <textarea name="message" placeholder="Tell us a bit about your business and what you need help with."></textarea>
+              <label for="cb-6">Message (Optional)</label>
+              <textarea id="cb-6" name="message" placeholder="Tell us a bit about your business and what you need help with."></textarea>
             </div>
-            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Request My Callback</button>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Request my callback</button>
             <p class="form-privacy">We don't share your information. Ever.</p>
           </form>
           <div id="form-success" style="display:none;text-align:center;padding:60px 20px;">
@@ -159,8 +158,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="index.html" class="nav-logo" style="margin-bottom:4px;">
           <img src="logo-white.png" alt="Outside Agency" class="footer-logo-img">
         </a>
-        <p>Performance marketing for SMBs and eCommerce brands. Paid search, social, programmatic, connected TV, DOOH, content, and AI call answering, built to drive revenue.</p>
-        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a Free Call →</a>
+        <p>We follow the lead from the click to the booked job. Marketing for home service companies, local businesses and eCommerce brands.</p>
+        <a href="schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
         <h5>Services</h5>
@@ -179,18 +178,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
-        <a href="schedule.html">Schedule a Call</a>
+        <a href="schedule.html">Schedule a call</a>
       </div>
       <div class="footer-col">
         <h5>Contact</h5>
         <a href="mailto:marketing@outsideagency.net">marketing@outsideagency.net</a>
         <a href="tel:+19296849710">(929) 684-9710</a>
-        <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
-        <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
-        <a href="schedule.html">Book a Free Audit</a>
-        <div style="margin-top:20px;">
-          <p style="font-size:0.78rem;color:#333;margin-bottom:8px;font-family:var(--font-body);">No contracts. No commitment.<br>Free audit included.</p>
-        </div>
+        <address style="font-style:normal;font-size:1rem;margin:0;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
+        <p style="font-size:1rem;margin:0;margin:4px 0 12px;">Serving clients worldwide</p>
+        <a href="schedule.html">Book a free audit</a>
+        <p>No contracts. No commitment. Free audit included.</p>
       </div>
     </div>
     <div class="footer-bottom">
@@ -223,11 +220,11 @@ if (form) {
         form.style.display = 'none';
         success.style.display = 'block';
       } else {
-        btn.textContent = 'Something went wrong — try again';
+        btn.textContent = "That didn't send. Try again";
         btn.disabled = false;
       }
     } catch {
-      btn.textContent = 'Something went wrong — try again';
+      btn.textContent = "That didn't send. Try again";
       btn.disabled = false;
     }
   });

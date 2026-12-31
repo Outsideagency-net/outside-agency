@@ -31,12 +31,13 @@
           <a href="${root}services/ai-receptionist.html">AI Receptionist</a>
         </div>
       </div>
+      <a href="${root}smart-lead-capture.html">Smart Lead Capture</a>
       <a href="${root}about.html">About</a>
       <a href="${root}blog.html">Blog</a>
     </div>
     <div class="nav-actions">
-      <a href="${root}contact.html" class="btn btn-outline btn-sm">Request a Callback</a>
-      <a href="${root}schedule.html" class="btn btn-primary btn-sm">Schedule a Call</a>
+      <a href="${root}contact.html" class="btn btn-outline btn-sm">Request a callback</a>
+      <a href="${root}schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
     </div>
     <button class="hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -51,17 +52,17 @@
     <a href="${root}services/social-media-marketing.html">Social Media Marketing</a>
     <a href="${root}services/creative-design-agency.html">Creative Design</a>
     <a href="${root}services/content-creation-services.html">Content Creation</a>
-    <a href="${root}services/programmatic-advertising.html">Programmatic</a>
+    <a href="${root}services/programmatic-advertising.html">Programmatic Advertising</a>
     <a href="${root}services/connected-tv-advertising.html">Connected TV</a>
-    <a href="${root}services/digital-out-of-home-advertising.html">DOOH</a>
+    <a href="${root}services/digital-out-of-home-advertising.html">Digital Out of Home</a>
     <a href="${root}services/ai-receptionist.html">AI Receptionist</a>
   </div>
   <a href="${root}about.html">About</a>
   <a href="${root}blog.html">Blog</a>
   <a href="${root}smart-lead-capture.html">Smart Lead Capture</a>
   <div class="mobile-cta" style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
-    <a href="${root}schedule.html" class="btn btn-primary btn-lg" style="justify-content:center;">Schedule a Call</a>
-    <a href="${root}contact.html" class="btn btn-outline btn-lg" style="justify-content:center;">Request a Callback</a>
+    <a href="${root}schedule.html" class="btn btn-primary btn-lg" style="justify-content:center;">Schedule a call</a>
+    <a href="${root}contact.html" class="btn btn-outline btn-lg" style="justify-content:center;">Request a callback</a>
   </div>
 </nav>`;
 
@@ -100,8 +101,8 @@
         <a href="${root}index.html" class="nav-logo" style="margin-bottom:4px;">
           <img src="${root}logo-white.png" alt="Outside Agency" class="footer-logo-img">
         </a>
-        <p>Performance marketing for SMBs and eCommerce brands. Paid search, social, programmatic, connected TV, DOOH, content, and AI call answering, built to drive revenue.</p>
-        <a href="${root}schedule.html" class="btn btn-primary btn-sm">Schedule a Free Call →</a>
+        <p>We follow the lead from the click to the booked job. Marketing for home service companies, local businesses and eCommerce brands.</p>
+        <a href="${root}schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">
         <h5>Services</h5>
@@ -120,7 +121,7 @@
         <a href="${root}about.html">About</a>
         <a href="${root}blog.html">Blog</a>
         <a href="${root}contact.html">Contact</a>
-        <a href="${root}schedule.html">Schedule a Call</a>
+        <a href="${root}schedule.html">Schedule a call</a>
       </div>
       <div class="footer-col">
         <h5>Contact</h5>
@@ -128,10 +129,8 @@
         <a href="tel:+19296849710">(929) 684-9710</a>
         <address style="font-style:normal;font-size:0.85rem;line-height:1.6;margin-top:8px;">900 Fulton Street<br>Farmingdale, NY 11735</address>
         <p style="font-size:0.85rem;margin:4px 0 12px;">Serving clients worldwide</p>
-        <a href="${root}schedule.html">Book a Free Audit</a>
-        <div style="margin-top:20px;">
-          <p style="font-size:0.78rem;color:#333;margin-bottom:8px;font-family:var(--font-body);">No contracts. No commitment.<br>Free audit included.</p>
-        </div>
+        <a href="${root}schedule.html">Book a free audit</a>
+        <p>No contracts. No commitment. Free audit included.</p>
       </div>
     </div>
     <div class="footer-bottom">

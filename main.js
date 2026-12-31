@@ -19,6 +19,8 @@ document.addEventListener('DOMContentLoaded', () => {
     hamburger.addEventListener('click', () => {
       hamburger.classList.toggle('open');
       mobileNav.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', mobileNav.classList.contains('open'));
+      hamburger.textContent = mobileNav.classList.contains('open') ? 'Close' : 'Menu';
       document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
     });
   }

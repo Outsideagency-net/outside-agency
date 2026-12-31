@@ -15,7 +15,7 @@
 <nav id="nav">
   <div class="container">
     <a href="${root}index.html" class="nav-logo">
-      <img src="${root}logo-white.png" alt="Outside Agency" class="nav-logo-img">
+      <img src="${root}logo-mark.png" alt="Outside Agency" class="nav-logo-img" width="240" height="242">
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
@@ -31,17 +31,11 @@
           <a href="${root}services/ai-receptionist.html">AI Receptionist</a>
         </div>
       </div>
-      <a href="${root}smart-lead-capture.html">Smart Lead Capture</a>
       <a href="${root}about.html">About</a>
       <a href="${root}blog.html">Blog</a>
     </div>
-    <div class="nav-actions">
-      <a href="${root}contact.html" class="btn btn-outline btn-sm">Request a callback</a>
-      <a href="${root}schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
-    </div>
-    <button class="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <a href="tel:+19296849710" class="nav-tel">(929) 684-9710</a>
+    <button class="hamburger" aria-expanded="false">Menu</button>
   </div>
 </nav>
 <nav class="mobile-nav">
@@ -60,9 +54,9 @@
   <a href="${root}about.html">About</a>
   <a href="${root}blog.html">Blog</a>
   <a href="${root}smart-lead-capture.html">Smart Lead Capture</a>
-  <div class="mobile-cta" style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
-    <a href="${root}schedule.html" class="btn btn-primary btn-lg" style="justify-content:center;">Schedule a call</a>
-    <a href="${root}contact.html" class="btn btn-outline btn-lg" style="justify-content:center;">Request a callback</a>
+  <div class="mobile-cta">
+    <a href="${root}schedule.html" class="btn btn-primary btn-lg">Schedule a call</a>
+    <a href="${root}contact.html" class="btn btn-outline btn-lg">Request a callback</a>
   </div>
 </nav>`;
 
@@ -101,7 +95,7 @@
         <a href="${root}index.html" class="nav-logo" style="margin-bottom:4px;">
           <img src="${root}logo-white.png" alt="Outside Agency" class="footer-logo-img">
         </a>
-        <p>We follow the lead from the click to the booked job. Marketing for home service companies, local businesses and eCommerce brands.</p>
+        <p>Marketing for home service companies, local businesses and eCommerce brands.</p>
         <a href="${root}schedule.html" class="btn btn-primary btn-sm">Schedule a call</a>
       </div>
       <div class="footer-col">

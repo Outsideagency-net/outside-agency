@@ -187,8 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const currentPath = window.location.pathname;
   document.querySelectorAll('.nav-links a, .mobile-nav a').forEach(a => {
     if (a.getAttribute('href') === currentPath ||
-        (currentPath.includes('/services') && a.getAttribute('href') === 'services.html') ||
-        (currentPath.includes('/case-studies') && a.getAttribute('href') === 'case-studies.html')) {
+        (currentPath.includes('/services') && a.getAttribute('href') === 'services.html')) {
       a.classList.add('active');
     }
   });

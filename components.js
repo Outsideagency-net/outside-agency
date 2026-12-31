@@ -7,7 +7,7 @@
 
 (function() {
   const path = window.location.pathname;
-  const inSubfolder = path.includes('/services/') || path.includes('/case-studies/') || path.includes('/blog/');
+  const inSubfolder = path.includes('/services/') || path.includes('/blog/');
   const root = inSubfolder ? '../' : '';
 
   // ── NAV ───────────────────────────────────────────────────
@@ -31,7 +31,6 @@
           <a href="${root}services/ai-receptionist.html">AI Receptionist</a>
         </div>
       </div>
-      <a href="${root}case-studies.html">Case Studies</a>
       <a href="${root}about.html">About</a>
       <a href="${root}blog.html">Blog</a>
     </div>
@@ -57,7 +56,6 @@
     <a href="${root}services/digital-out-of-home-advertising.html">DOOH</a>
     <a href="${root}services/ai-receptionist.html">AI Receptionist</a>
   </div>
-  <a href="${root}case-studies.html">Case Studies</a>
   <a href="${root}about.html">About</a>
   <a href="${root}blog.html">Blog</a>
   <a href="${root}smart-lead-capture.html">Smart Lead Capture</a>
@@ -120,7 +118,6 @@
       <div class="footer-col">
         <h5>Company</h5>
         <a href="${root}about.html">About</a>
-        <a href="${root}case-studies.html">Case Studies</a>
         <a href="${root}blog.html">Blog</a>
         <a href="${root}contact.html">Contact</a>
         <a href="${root}schedule.html">Schedule a Call</a>
